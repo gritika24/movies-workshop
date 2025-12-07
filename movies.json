@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "3",
+      "title": "genius play",
+      "year": 2021,
+      "genre": "Adventure"
+    },
+    {
+      "id": "16e8",
+      "title": "Barbie",
+      "genre": "Fanstasy",
+      "year": 2025
+    },
+    {
+      "id": "60ad",
+      "title": "Maficient",
+      "genre": "Friction",
+      "year": 2026
+    },
+    {
+      "id": "4bc4",
+      "title": "titanic",
+      "year": 2005,
+      "genre": "romance"
+    }
+  ]
+}
